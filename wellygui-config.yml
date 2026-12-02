@@ -91,9 +91,9 @@ resource-pack:
   # Ссылка на конкретный commit никогда не кэшируется у клиента, поэтому
   # обновление без рестарта подхватывается сразу.
   # Тот же файл лежит в plugins/WellyGUI/wellygui-style.zip.
-  url: "https://raw.githubusercontent.com/abibaokak/-rp2/c6a63d1a619e314e34891aac4758d82bfcb352c7/wellygui-style-winter.zip"
+  url: "https://raw.githubusercontent.com/abibaokak/-rp2/41e95948c26b6e202e104b6c5207ff649b6b4758/wellygui-style-winter.zip"
   # SHA1 пака: пусто — без проверки, "auto" — хэш встроенного файла.
-  sha1: "198815B630FDBE4ACF74C7ABE49AEFD0C990F499"
+  sha1: "22419F8CE7279C99D986AE04830605CBE60C19F5"
   # Добавлять ?v=<хэш> к ссылке, чтобы клиент не взял старый пак из кэша.
   cache-bust: true
   # true — игрок не сможет отказаться от пака.
