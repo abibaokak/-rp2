@@ -57,8 +57,8 @@ resource-pack:
 resource-pack:
   enabled: true
   # Ссылка, закреплённая за коммитом: клиент никогда не возьмёт старый пак из кэша.
-  url: 'https://raw.githubusercontent.com/abibaokak/-rp2/c6a63d1a619e314e34891aac4758d82bfcb352c7/wellygui-style-winter.zip'
-  sha1: '198815B630FDBE4ACF74C7ABE49AEFD0C990F499'
+  url: 'https://raw.githubusercontent.com/abibaokak/-rp2/1513149c80713a3bf207d27c6d10f547935ddd72/wellygui-style-winter.zip'
+  sha1: '1D5E4CF18D71D9BE664696F6A94F9710713A1350'
   cache-bust: true
 ```
 
@@ -100,8 +100,8 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 |---|---|
 | `fourmaces-godmace.zip` | `a683c1e97fdd6ea08cff526b16fd4594de420a02` |
 | `pugalopack.zip` | `466badc38efda038fe6328cb62e53641992dcf06` |
-| `wellygui-style.zip` | `198815b630fdbe4acf74c7abe49aefd0c990f499` |
-| `wellygui-style-winter.zip` | `198815b630fdbe4acf74c7abe49aefd0c990f499` |
+| `wellygui-style.zip` | `1d5e4cf18d71d9be664696f6a94f9710713a1350` |
+| `wellygui-style-winter.zip` | `1d5e4cf18d71d9be664696f6a94f9710713a1350` |
 
 ## Совместимость
 
