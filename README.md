@@ -1,7 +1,8 @@
-# FourMaces + WellyGUI — ресурспаки
+# FourMaces + WellyGUI + AnarchyArtifacts — ресурспаки
 
-Красивый ресурспак для **Божественной булавы** из плагина FourMaces
-и **зимнее (лёд/снег) оформление всех GUI** для плагина WellyGUI.
+Красивый ресурспак для **Божественной булавы** из плагина FourMaces,
+**зимнее (лёд/снег) оформление всех GUI** для плагина WellyGUI и
+**3D-модели 13 сфер + сферовых деталей** для AnarchyArtifacts.
 
 Булава получает кастомную модель через `CustomModelData: 421001`.
 
@@ -23,6 +24,7 @@ WellyGUI 1.0.0 отправляет отдельный пак `wellygui-style.zi
 | `fourmaces-godmace.zip` | Только FourMaces God Mace | `https://raw.githubusercontent.com/abibaokak/-rp2/main/fourmaces-godmace.zip` |
 | `wellygui-style.zip` | Зимнее GUI для WellyGUI (инвентарь + E) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/wellygui-style.zip` |
 | `wellygui-style-winter.zip` | То же зимнее GUI (версионная копия) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/wellygui-style-winter.zip` |
+| `anarchyartifacts-rp.zip` | 13 сфер, сферовые детали и осколок Энда (3D-модели) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/anarchyartifacts-rp.zip` |
 
 `pugalopack.zip` специально сделан под сервер с Candy-праздником:
 `https://raw.githubusercontent.com/abibaokak/-rp2/main/pugalopack.zip`.
@@ -94,6 +96,26 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 
 Этот пункт нужен только если не используется ни один из плагинов выше.
 
+### Вариант 5 — AnarchyArtifacts отправляет свой пак
+
+Плагин AnarchyArtifacts 1.1.1+ сам раздаёт `anarchyartifacts-rp.zip`
+и складывает его с остальными паками сервера через `Player#addResourcePack`.
+В `plugins/AnarchyArtifacts/config.yml`:
+
+```yaml
+resource-pack:
+  enabled: true
+  url: 'https://raw.githubusercontent.com/abibaokak/-rp2/main/anarchyartifacts-rp.zip'
+  sha1: 'auto'
+  cache-bust: true
+  force: false
+  prompt: '<gradient:#F1E9FF:#8B5CF6><bold>WellyFun</bold></gradient> <#C7D7E5>— сферы и артефакты</#C7D7E5>'
+```
+
+После `/artifacts reload` пак уходит новым игрокам; повторно разослать всем —
+`/artifacts pack`. В паке: 13 сфер, сферовая деталь и осколок Энда
+(собственные 3D-модели и текстуры, без свечения чарования).
+
 ## SHA1
 
 | Файл | SHA1 |
@@ -102,6 +124,7 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 | `pugalopack.zip` | `466badc38efda038fe6328cb62e53641992dcf06` |
 | `wellygui-style.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
 | `wellygui-style-winter.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
+| `anarchyartifacts-rp.zip` | `0256ab8f5066488d76633559510c600ccf00bfe9` |
 
 ## Совместимость
 
