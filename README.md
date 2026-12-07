@@ -98,7 +98,7 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 
 ### Вариант 5 — AnarchyArtifacts отправляет свой пак
 
-Плагин AnarchyArtifacts 1.1.3+ сам раздаёт `anarchyartifacts-rp.zip`
+Плагин AnarchyArtifacts 1.1.4+ сам раздаёт `anarchyartifacts-rp.zip`
 и складывает его с остальными паками сервера через `Player#addResourcePack`.
 В `plugins/AnarchyArtifacts/config.yml`:
 
@@ -113,9 +113,9 @@ resource-pack:
 ```
 
 После `/artifacts reload` пак уходит новым игрокам; повторно разослать всем —
-`/artifacts pack`. В паке: 13 сфер кубической формы со скруглёнными рёбрами,
-сферовая деталь и осколок Энда (собственные 3D-модели и текстуры,
-без свечения чарования).
+`/artifacts pack`. В паке: 13 сфер кубической формы со скруглёнными рёбрами
+(базовый предмет — голова игрока `PLAYER_HEAD`), сферовая деталь и осколок
+Энда (собственные 3D-модели и текстуры, без свечения чарования).
 
 ## SHA1
 
