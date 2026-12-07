@@ -98,7 +98,7 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 
 ### Вариант 5 — AnarchyArtifacts отправляет свой пак
 
-Плагин AnarchyArtifacts 1.1.1+ сам раздаёт `anarchyartifacts-rp.zip`
+Плагин AnarchyArtifacts 1.1.2+ сам раздаёт `anarchyartifacts-rp.zip`
 и складывает его с остальными паками сервера через `Player#addResourcePack`.
 В `plugins/AnarchyArtifacts/config.yml`:
 
@@ -124,7 +124,7 @@ resource-pack:
 | `pugalopack.zip` | `466badc38efda038fe6328cb62e53641992dcf06` |
 | `wellygui-style.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
 | `wellygui-style-winter.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
-| `anarchyartifacts-rp.zip` | `0256ab8f5066488d76633559510c600ccf00bfe9` |
+| `anarchyartifacts-rp.zip` | `EA6BA543E59A02628B3A0956793A0FCCFEB6AB17` |
 
 ## Совместимость
 
