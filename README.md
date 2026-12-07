@@ -24,7 +24,7 @@ WellyGUI 1.0.0 отправляет отдельный пак `wellygui-style.zi
 | `fourmaces-godmace.zip` | Только FourMaces God Mace | `https://raw.githubusercontent.com/abibaokak/-rp2/main/fourmaces-godmace.zip` |
 | `wellygui-style.zip` | Зимнее GUI для WellyGUI (инвентарь + E) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/wellygui-style.zip` |
 | `wellygui-style-winter.zip` | То же зимнее GUI (версионная копия) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/wellygui-style-winter.zip` |
-| `anarchyartifacts-rp.zip` | 13 сфер, сферовые детали и осколок Энда (3D-модели) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/anarchyartifacts-rp.zip` |
+| `anarchyartifacts-rp.zip` | 13 сфер (объёмный куб), сферовые детали и осколок Энда (3D-модели) | `https://raw.githubusercontent.com/abibaokak/-rp2/main/anarchyartifacts-rp.zip` |
 
 `pugalopack.zip` специально сделан под сервер с Candy-праздником:
 `https://raw.githubusercontent.com/abibaokak/-rp2/main/pugalopack.zip`.
@@ -98,7 +98,7 @@ resource-pack-prompt={"text":"Божественная булава FourMaces","
 
 ### Вариант 5 — AnarchyArtifacts отправляет свой пак
 
-Плагин AnarchyArtifacts 1.1.2+ сам раздаёт `anarchyartifacts-rp.zip`
+Плагин AnarchyArtifacts 1.1.3+ сам раздаёт `anarchyartifacts-rp.zip`
 и складывает его с остальными паками сервера через `Player#addResourcePack`.
 В `plugins/AnarchyArtifacts/config.yml`:
 
@@ -113,8 +113,9 @@ resource-pack:
 ```
 
 После `/artifacts reload` пак уходит новым игрокам; повторно разослать всем —
-`/artifacts pack`. В паке: 13 сфер, сферовая деталь и осколок Энда
-(собственные 3D-модели и текстуры, без свечения чарования).
+`/artifacts pack`. В паке: 13 сфер кубической формы со скруглёнными рёбрами,
+сферовая деталь и осколок Энда (собственные 3D-модели и текстуры,
+без свечения чарования).
 
 ## SHA1
 
@@ -124,7 +125,7 @@ resource-pack:
 | `pugalopack.zip` | `466badc38efda038fe6328cb62e53641992dcf06` |
 | `wellygui-style.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
 | `wellygui-style-winter.zip` | `74226bf61019d9853e1c1183bc0283979e27b88e` |
-| `anarchyartifacts-rp.zip` | `EA6BA543E59A02628B3A0956793A0FCCFEB6AB17` |
+| `anarchyartifacts-rp.zip` | `B031F3BB795DB6D46778F0FDAC91E82E79E4DC0E` |
 
 ## Совместимость
 
